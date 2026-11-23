@@ -1,9 +1,9 @@
-# 📸 Reporte Captura Stealth - 2026-11-09 19:40:43
+# 📸 Reporte Captura Stealth - 2026-11-23 21:07:42
 
 ## 🎯 Información del Intento
 - **Intento**: 2
-- **Fecha**: 2026-11-09 19:40:43 UTC
-- **Workflow Run**: 42684351890
+- **Fecha**: 2026-11-23 21:07:42 UTC
+- **Workflow Run**: 45264256528
 - **Estrategia**: Stealth Avanzado con delays humanizados
 
 ## 📁 Resultados
@@ -68,4 +68,6 @@
 - **captura-stealth-2026-10-26.png**: 45296 bytes - ⚠️ POSIBLE BLOQUEO
 - **captura-stealth-2026-11-02.png**: 45345 bytes - ⚠️ POSIBLE BLOQUEO
 - **captura-stealth-2026-11-09.png**: 46182 bytes - ⚠️ POSIBLE BLOQUEO
+- **captura-stealth-2026-11-16.png**: 45208 bytes - ⚠️ POSIBLE BLOQUEO
+- **captura-stealth-2026-11-23.png**: 49306 bytes - ⚠️ POSIBLE BLOQUEO
 - **screenshot-2025-07-22.png**: 40468 bytes - ⚠️ POSIBLE BLOQUEO
